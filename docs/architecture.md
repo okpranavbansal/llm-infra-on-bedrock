@@ -93,8 +93,8 @@ flowchart TD
     end
 
     subgraph gke [GKE]
-        KSA[copilot-sa\nKubernetes SA\nprd-copilot namespace]
-        GSA[copilot-gke@prj-acme-prd\nGCP Service Account]
+        KSA[platform-sa\nKubernetes SA\nprd-platform namespace]
+        GSA[platform-gke@prj-acme-prd\nGCP Service Account]
         K8sSecret[aws-credentials\nKubernetes Secret\nAWS_ACCESS_KEY_ID\nAWS_SECRET_ACCESS_KEY]
     end
 

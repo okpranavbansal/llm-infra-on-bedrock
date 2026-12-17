@@ -6,7 +6,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: llm-orchestrator
-  namespace: prd-copilot
+  namespace: prd-platform
   annotations:
     reloader.stakater.com/auto: "true"
 spec:
@@ -21,10 +21,10 @@ spec:
         team: llm
         version: v1
     spec:
-      serviceAccountName: copilot-sa
+      serviceAccountName: platform-sa
       containers:
         - name: llm-orchestrator
-          image: asia-southeast1-docker.pkg.dev/prj-acme-prd/copilot/llm-orchestrator:latest
+          image: asia-southeast1-docker.pkg.dev/prj-acme-prd/platform/llm-orchestrator:latest
           ports:
             - name: grpc
               containerPort: 50051
